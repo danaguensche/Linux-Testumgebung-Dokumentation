@@ -6,7 +6,7 @@ Choose Filesystem
 
 Ext4 vs XFS
 
-EXT4 → bietet solide Performance, Stabilität und wird als Standard-Dateisystem in vielen Linux-Distributionen verwende
+EXT4 → bietet solide Performance, Stabilität und wird als Standard-Dateisystem in vielen Linux-Distributionen verwendet
 
 XFS → zeichnet sich durch hohe Performance, Skalierbarkeit und effiziente Handhabung großer Dateien aus
 
@@ -20,12 +20,20 @@ Nach der Auswahl konnte die Installation erfolgreich abgeschlossen und das Syste
 
 hostname: ipfire-router  
 domainname: schaumIT  
-**Login als Root-Admin für die Konsole**  
+
+
+#### Login als Root-Admin für die Konsole 
 root-user: root  
 root-password: test  
-**Login für WebUI**
+
+---
+
+#### Login für WebUI
 admin-user: admin  
 ipfire-admin-password: test
+
+---
+
 
 ### Network Configuration Type
 
@@ -36,9 +44,10 @@ ipfire-admin-password: test
 |  ORANGE |  DMZ |  The DeMilitarized Zone - an unprotected network accessible from the internet |
 |  BLUE |  WLAN | The wireless network - separate network for wireless clients  |
 
-Wir haben uns für RED + GREEN entschieden, da wir nur 2 Netzwerkadapter zur Verfügung haben
+Wir haben uns für RED + GREEN entschieden, da wir nur 2 Netzwerkadapter zur Verfügung haben, und jede Zone einen eigenen Adapter benötigt.
 
 ### DRIVERS AND CARD ASSIGNMENT
+
 Im nächsten Schritt haben wir die Netzwerkadapter für RED und GREEN ausgewählt  
 
 CONTROLLER NAME: RTL8125  
@@ -57,14 +66,14 @@ Network Mask: 255.255.255.0
 
 RED ADAPTER 
 
-Addresse über DHCP beziehen (mit Leertaste bestätigen)
+Addresse über DHCP beziehen (mit Leertaste bestätigen)  
 
 ### DHCP Server Configuration
 
-Start Address: 192.168.0.64
-End Address: 192.168.0.128
-Primary DNS: 192.168.0.1
-Secondary DNS:
-Default lease (mins): 64
-Max lease (mins): 128
-Domain Name Suffix: schaumIT
+Start Address: 192.168.0.64  
+End Address: 192.168.0.128  
+Primary DNS: 192.168.0.1  
+Secondary DNS:  
+Default lease (mins): 64  
+Max lease (mins): 128  
+Domain Name Suffix: schaumIT  
