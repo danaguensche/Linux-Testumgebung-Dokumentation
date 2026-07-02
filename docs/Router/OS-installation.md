@@ -18,14 +18,16 @@ Nach der Auswahl konnte die Installation erfolgreich abgeschlossen und das Syste
 
 ## Konfiguration
 
-hostname: ipfire-router
-domainname: schaumIT
-root-password: test
+hostname: ipfire-router  
+domainname: schaumIT  
+**Login als Root-Admin für die Konsole**  
+root-user: root  
+root-password: test  
+**Login für WebUI**
+admin-user: admin  
 ipfire-admin-password: test
 
 ### Network Configuration Type
-
-Green + Red + Orange 
 
 | COLORCODE  | NETWORKTYPE  | DESCRIPTION  |
 |---|---|---|
@@ -37,21 +39,21 @@ Green + Red + Orange
 Wir haben uns für RED + GREEN entschieden, da wir nur 2 Netzwerkadapter zur Verfügung haben
 
 ### DRIVERS AND CARD ASSIGNMENT
-Im nächsten Schritt haben wir die Netzwerkadapter für RED und GREEN ausgewählt
+Im nächsten Schritt haben wir die Netzwerkadapter für RED und GREEN ausgewählt  
 
-CONTROLLER NAME: RTL8125
-MAC-ADRESSE GREEN: 10:5a:96:20:f6:27
+CONTROLLER NAME: RTL8125  
+MAC-ADRESSE GREEN: 10:5a:96:20:f6:27  
 
-MAC-ADRESSE RED:   10:ff:e0:c3:1a:14
-CONTROLLER NAME: RTL8111
+MAC-ADRESSE RED:   10:ff:e0:c3:1a:14  
+CONTROLLER NAME: RTL8111  
 
 
 ### Address Settings
 
 GREEN ADAPTER
 
-IP address: 192.168.0.1
-Network Mask: 255.255.255.0
+IP address: 192.168.0.1  
+Network Mask: 255.255.255.0  
 
 RED ADAPTER 
 
