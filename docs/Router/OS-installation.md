@@ -27,7 +27,7 @@ Network Configuration Type
 
 Green + Red + Orange 
 
-|   |   |   |
+| COLORCODE  | NETWORKTYPE  | DESCRIPTION  |
 |---|---|---|
 | RED  |WAN| The external network - the connection to an Internet Service Provider (ISP)  |
 |  GREEN | LAN  |  The local network (LAN) - an internal private network |
