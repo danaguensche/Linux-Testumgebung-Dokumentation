@@ -79,3 +79,5 @@ Max lease (mins): 128
 Domain Name Suffix: schaumIT  
 
 Als nächsten Schritt testen wir ob wir mit einem Client auf die Weboberfläche von IPFire zugreifen können
+
+https://192.168.0.1:444 auf einem Client im Browser öffnen
