@@ -23,7 +23,7 @@ domainname: schaumIT
 root-password: test
 ipfire-admin-password: test
 
-Network Configuration Type
+### Network Configuration Type
 
 Green + Red + Orange 
 
@@ -33,3 +33,36 @@ Green + Red + Orange
 |  GREEN | LAN  |  The local network (LAN) - an internal private network |
 |  ORANGE |  DMZ |  The DeMilitarized Zone - an unprotected network accessible from the internet |
 |  BLUE |  WLAN | The wireless network - separate network for wireless clients  |
+
+Wir haben uns für RED + GREEN entschieden, da wir nur 2 Netzwerkadapter zur Verfügung haben
+
+### DRIVERS AND CARD ASSIGNMENT
+Im nächsten Schritt haben wir die Netzwerkadapter für RED und GREEN ausgewählt
+
+CONTROLLER NAME: RTL8125
+MAC-ADRESSE GREEN: 10:5a:96:20:f6:27
+
+MAC-ADRESSE RED:   10:ff:e0:c3:1a:14
+CONTROLLER NAME: RTL8111
+
+
+### Address Settings
+
+GREEN ADAPTER
+
+IP address: 192.168.0.1
+Network Mask: 255.255.255.0
+
+RED ADAPTER 
+
+Addresse über DHCP beziehen (mit Leertaste bestätigen)
+
+### DHCP Server Configuration
+
+Start Address: 192.168.0.64
+End Address: 192.168.0.128
+Primary DNS: 192.168.0.1
+Secondary DNS:
+Default lease (mins): 64
+Max lease (mins): 128
+Domain Name Suffix: schaumIT
