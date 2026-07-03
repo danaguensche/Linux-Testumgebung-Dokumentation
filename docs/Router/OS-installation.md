@@ -2,6 +2,14 @@
 
 OS: IPFire
 
+### Hardware Anforderungen 
+
+| Processor | x86_64 or ARM64 CPU with 1 GHz or better or a supported ARM SBC |
+|------------|--------------------|
+| Memory    | 1GB oder mehr |
+| Storage   | min. 4GB Festplattenspeicher |
+| Network   | min. 2 Netzwerkadapter 
+
 Choose Filesystem
 
 Ext4 vs XFS
