@@ -17,7 +17,7 @@ Dokumentation: https://www.ipfire.org/docs/installation
 
 Nachdem man ein Bootmedium erstellt hat, kann man das Betriebssystem von diesem Medium aus auf eine Hardware installieren. 
 
-<img src="./img/bootsplash_v2.webp" alt="Alternativtext" width="40%">
+<img src="./img/bootsplash_v2.webp" alt="img" width="40%">
 
 
 ### Dateisystem auswählen  
@@ -34,68 +34,15 @@ EXT4 wird von der IPFire Community bevorzugt verwendet und empfohlen
 
 Nach der Auswahl konnte die Installation erfolgreich abgeschlossen und das System neugestartet werden.
 
-## Konfiguration
 
-hostname: ipfire-router  
-domainname: schaumIT  
+### Installation beenden
 
+Bei der Installation wird noch nach der Auswahl der Festplattenpartition, Sprache etc. gefragt.
+Nachdem diese Schritte abgeschlossen sind, sollte dieses Fenster zu sehen sein.
 
-#### Login als Root-Admin für die Konsole 
-root-user: root  
-root-password: test  
+<img src="./img/installing_the_system.webp" alt="img" width="40%">
 
----
+Nachdem die Installationen abgeschlossen sind, ist ein Neustart erforderlich.
 
-#### Login für WebUI
-admin-user: admin  
-ipfire-admin-password: test
+<img src="./img/congrats.webp" alt="img" width="40%">
 
----
-
-
-### Network Configuration Type
-
-| COLORCODE  | NETWORKTYPE  | DESCRIPTION  |
-|---|---|---|
-| RED  |WAN| The external network - the connection to an Internet Service Provider (ISP)  |
-|  GREEN | LAN  |  The local network (LAN) - an internal private network |
-|  ORANGE |  DMZ |  The DeMilitarized Zone - an unprotected network accessible from the internet |
-|  BLUE |  WLAN | The wireless network - separate network for wireless clients  |
-
-Wir haben uns für RED + GREEN entschieden, da wir nur 2 Netzwerkadapter zur Verfügung haben, und jede Zone einen eigenen Adapter benötigt.
-
-### DRIVERS AND CARD ASSIGNMENT
-
-Im nächsten Schritt haben wir die Netzwerkadapter für RED und GREEN ausgewählt  
-
-CONTROLLER NAME: RTL8125  
-MAC-ADRESSE GREEN: 10:5a:96:20:f6:27  
-
-MAC-ADRESSE RED:   10:ff:e0:c3:1a:14  
-CONTROLLER NAME: RTL8111  
-
-
-### Address Settings
-
-GREEN ADAPTER
-
-IP address: 192.168.0.1  
-Network Mask: 255.255.255.0  
-
-RED ADAPTER 
-
-Addresse über DHCP beziehen (mit Leertaste bestätigen)  
-
-### DHCP Server Configuration
-
-Start Address: 192.168.0.64  
-End Address: 192.168.0.128  
-Primary DNS: 192.168.0.1  
-Secondary DNS:  
-Default lease (mins): 64  
-Max lease (mins): 128  
-Domain Name Suffix: schaumIT  
-
-Als nächsten Schritt testen wir ob wir mit einem Client auf die Weboberfläche von IPFire zugreifen können
-
-https://192.168.0.1:444 auf einem Client im Browser öffnen
