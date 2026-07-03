@@ -10,6 +10,14 @@ OS: IPFire
 | Storage   | min. 4GB Festplattenspeicher |
 | Network   | min. 2 Netzwerkadapter 
 
+
+### Installation
+
+Nachdem man ein Bootmedium erstellt hat, kann man das Betriebssystem von diesem Medium aus auf eine Hardware installieren. 
+
+![](docs\Router\img\bootsplash_v2.webp)
+
+
 Choose Filesystem
 
 Ext4 vs XFS
