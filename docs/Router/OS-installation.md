@@ -2,6 +2,8 @@
 
 OS: IPFire
 
+Dokumentation: https://www.ipfire.org/docs/installation
+
 ### Hardware Anforderungen 
 
 | Processor | x86_64 or ARM64 CPU with 1 GHz or better or a supported ARM SBC |
@@ -15,10 +17,10 @@ OS: IPFire
 
 Nachdem man ein Bootmedium erstellt hat, kann man das Betriebssystem von diesem Medium aus auf eine Hardware installieren. 
 
-![](docs\Router\img\bootsplash_v2.webp)
+<img src="./img/bootsplash_v2.webp" alt="Alternativtext" width="40%">
 
 
-Choose Filesystem
+### Dateisystem auswählen  
 
 Ext4 vs XFS
 
