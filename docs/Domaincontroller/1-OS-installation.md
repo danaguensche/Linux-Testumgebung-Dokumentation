@@ -29,7 +29,7 @@ IPv4 Methode
 
 Manuelle Konfiguration 
 
-<img src="1.png" alt="img" width="40%">
+<img src="./img/1.png" alt="img" width="40%">
 
 
 Subnetz -> Wird im xxx.xxx.xxx.xxx/xx Format eingetragen  
@@ -53,7 +53,7 @@ Sollte bereits richtig voreingestellt werden insofern keine besondere Anforderun
 
 ### Profile Configuration
 
-<img src="2.png" alt="img" width="40%">
+<img src="./img/2.png" alt="img" width="40%">
 
 ---
 
