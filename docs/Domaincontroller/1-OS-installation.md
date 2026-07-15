@@ -79,7 +79,7 @@ Für eine statische IP könnte die Konfiguration ungefähr so aussehen
 ´´´
 network:
 	version: 2
-	ethernets: enp0s5
+	ethernets: enp0s5 //bzw. die korrekte Ethernet-Adapter Bezeichnung
 		dhcp4: no
 		addresses:
   192.168.1.14/24
