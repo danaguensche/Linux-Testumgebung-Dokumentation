@@ -65,12 +65,29 @@ SSH ist wichtig um später einen Fernzugriff zu ermöglichen
 
 ### Keine Internetverbindung?
 
-Ping –c 4 8.8.8.8 -> schickt 4 Pakete an den Googleserver  
-Ping –c 4 192.168.1.10 -> PC im Netzwerk pingen (in diesem Beispiel DNS Server)  
-Ping –c 4 google.com -> testen ob DNS funktioniert  
+´´´
+Ping –c 4 8.8.8.8 
+´´´
+-> schickt 4 Pakete an den Googleserver  
+
+´´´
+Ping –c 4 192.168.1.10 
+´´´
+
+-> PC im Netzwerk pingen (in diesem Beispiel DNS Server)  
+
+´´´
+Ping –c 4 google.com 
+´´´
+-> testen ob DNS funktioniert  
 
 #### Netzwerkstatus anzeigen
-Ip a -> zeigt IP Adressen und aktive Schnittstellen an  
+
+´´´
+Ip a 
+´´´
+
+-> zeigt IP Adressen und aktive Schnittstellen an  
 Nmcli device status -> zeigt an ob die Schnittstellen verbunden sind  
 
 Sudo nano /etc/netplan*.yaml ->Netplan konfigurieren  
@@ -78,17 +95,31 @@ Für eine statische IP könnte die Konfiguration ungefähr so aussehen
 
 ´´´
 network:
-	version: 2
-	ethernets: enp0s5 //bzw. die korrekte Ethernet-Adapter Bezeichnung
-		dhcp4: no
-		addresses:
-  192.168.1.14/24
-gateway4: 192.168.1.1
-nameservers:
-addresses: [8.8.8.8, 192.168.1.10]
+  version: 2
+  ethernets:
+    enp2s0: 		#Schnittstellenname anpassen
+      dhcp4: no
+      addresses:
+        - 192.168.0.5/24
+        nameservers:
+          addresses:
+            - 8.8.8.8
+        routes:
+          - to: default
+            via: 192.168.0.1
 ´´´
 
 DANACH  
+
+´´´
 Sudo netplan apply  
+´´´
+
+Wenn es einen YAML Fehler gibt, wird Netplan apply eine Meldung anzeigen, dann könnte dieser Befehl nützliche Informationen liefern  
+
+´´´
+sudo netplan try 
+´´´
+
 AUF EINRÜCKUNGEN ACHTEN!  
 
