@@ -4,5 +4,5 @@ Als erstes wird man gefragt, welche Pakete/Funktionalitäten man auf den Server 
 
 Wir haben uns für Domain Controller and File Sharing, DNS Server und Firewall entschieden.
 
-<img src="./img/install-19-wizard.png" alt="img" width="40%">
+<img src="./img/install-19-wizard.png" alt="img" width="60%">
 
