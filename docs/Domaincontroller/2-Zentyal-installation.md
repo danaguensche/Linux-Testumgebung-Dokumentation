@@ -1,6 +1,8 @@
 ## Installation
 
-Die Installation kann on-top auf einer Linux Ubuntu Distribution erfolgen.
+Zentyal läuft on top auf einer Ubuntu server edition und verwendet immer die LTS (Long Term Support) Versionen.
+
+Zentyal sollte exklusiv auf einer physischen oder virtuellen Maschine installiert werden, d.h. es sollte nur eine Instanz der Distribution in einem Netzwerk vorhanden sein.
 
 ### Schritte
 
